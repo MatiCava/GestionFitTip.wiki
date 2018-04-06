@@ -1,0 +1,11 @@
+Para esta prueba de concepto se agregaron las siguientes funcionalidades:
+* Logeo simplificado de usuarios:
+Se implemento una version simple de logeo para manejar los roles de los usuarios. Este es solo un comprobacion de usuario-contraseña para obtener el rol del usuario logeado.
+
+* Un usuario Instructor puede ver a todos los alumnos registrado en el sistema
+
+* Un usuario Instructor puede agregar un nuevo alumno al sistema:
+Se implemento la pagina de registro de alumnos al cual puede acceder un usuario con el rol instructor para crear un nuevo usuario alumno y registrarlo en el sistema.
+
+* Un usuario Instructor puede ver y editar la tabla de mediciones de un alumno:
+Un Instructor puede ver la tabla de medicion de un alumno y agregar una nueva medicion.
