@@ -10,3 +10,9 @@ La motivación de **GestionFit** surge debido a la problemática que nos comento
 ## Objetivo
 Nuestro objetivo es proporcionar herramientas para el fácil manejo de tareas básicas en un gimnasio. También proveer herramientas a los alumnos para tener un fácil acceso a sus rutinas, medidas, seguimientos, etc.
 
+## Stack tecnologico
+- Postgresql
+- Hibernate
+- Java 8
+- Spring Boot
+- Ionic 3
