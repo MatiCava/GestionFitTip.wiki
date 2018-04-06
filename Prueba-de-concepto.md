@@ -14,3 +14,4 @@ Un Instructor puede ver la tabla de medicion de un alumno y agregar una nueva me
 
 ## Diagrama del caso en el cual un Usuario Instructor agrega a un nuevo Alumno
 
+![arquitectura](https://github.com/MatiCava/GestionFitTip/blob/master/doc/Arquitectura.png)
