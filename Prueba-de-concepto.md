@@ -8,11 +8,11 @@ Se implementó una versión simple de logeo para manejar los roles de los usuari
 Se implementó la página de registro de alumnos al cual puede acceder un usuario con el rol instructor para crear un nuevo usuario alumno y registrarlo en el sistema.
 
 * Un usuario Instructor puede ver y editar la tabla de mediciones de un alumno:
-Un Instructor puede ver la tabla de medicion de un alumno y agregar una nueva medicion.
+Un Instructor puede ver la tabla de medición de un alumno y agregar una nueva medición.
 
 * Un usuario Alumno puede ver su informacion personal, medidas y rutinas asignadas.
 
-## Diagrama del caso en el cual un Usuario Instructor agrega a un nuevo Alumno
+## Diagrama del caso en el cual se incorporan medidas a un nuevo Alumno
 
 ![arquitecturaCaso](https://github.com/MatiCava/GestionFitTip/blob/master/doc/Arquitectura.png)
 
