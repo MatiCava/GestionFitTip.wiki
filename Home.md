@@ -16,3 +16,13 @@ Nuestro objetivo es proporcionar herramientas para el fácil manejo de tareas b�
 - Java 8
 - Spring Boot
 - Ionic 3
+
+## Alcance
+Las funcionalidades mínimas a implementar para el “core” de la aplicación son:
+* ABM de alumnos.
+* Agregar medidas a alumnos.
+* Guardar ejercicios y crear rutinas.
+* Asignar rutinas a alumnos.
+* Controlar asistencia de alumnos.
+* Notificaciones por mail a alumnos.
+* Integración con redes sociales para difusión de promociones del gimnasio.
