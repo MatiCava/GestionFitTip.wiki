@@ -15,7 +15,3 @@ Un Instructor puede ver la tabla de medición de un alumno y agregar una nueva m
 ## Diagrama del caso en el cual se incorporan medidas a un nuevo Alumno
 
 ![arquitecturaCaso](https://github.com/MatiCava/GestionFitTip/blob/master/doc/Arquitectura.png)
-
-## Diagrama arquitectura
-![diagramaBack](https://github.com/MatiCava/GestionFitTip/blob/master/doc/Diagrama%20Backend.png)
-![diagramaFront](https://github.com/MatiCava/GestionFitTip/blob/master/doc/Frontend%20diagrama.png)
