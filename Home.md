@@ -31,7 +31,7 @@ Las funcionalidades mínimas a implementar para el “core” de la aplicación 
 **Instructor**
 * Un nuevo alumno quiere empezar en el gimnasio y el instructor lo registra en la aplicación con los siguientes datos: usuario, contraseña, mail, nombre y apellido, cumpleaños, teléfono, peso, observaciones, objetivo y patologías.
 * Una vez inscrito el alumno, el instructor desea agregar las medidas de su pecho, cintura, brazos, abdomen, glúteo, muslo y pantorrilla. Así puede llevar un progreso del mismo.
-Luego el instructor desea asignarle una rutina al alumno para que pueda empezar a ejercitarse.
+* Luego el instructor desea asignarle una rutina al alumno para que pueda empezar a ejercitarse.
 
 **Alumno**
 * El alumno una vez registrado por el instructor puede ver su información personal, sus mediciones y sus rutinas con los ejercicios que le corresponden.
