@@ -26,3 +26,10 @@ Las funcionalidades mínimas a implementar para el “core” de la aplicación 
 * Controlar asistencia de alumnos.
 * Notificaciones por mail a alumnos.
 * Integración con redes sociales para difusión de promociones del gimnasio.
+
+## Circuito general
+
+**Instructor**
+*Un nuevo alumno quiere empezar en el gimnasio y el profesor lo registra en la aplicación con los siguientes datos: usuario, contraseña, mail, nombre y apellido, cumpleaños, teléfono, peso, observaciones, objetivo y patologías.
+*Una vez inscrito el alumno, el instructor desea agregar las medidas de su pecho, cintura, brazos, abdomen, glúteo, muslo y pantorrilla. Así puede llevar un progreso de el mismo.
+*Luego el instructor desea asignarle una rutina al alumno para que pueda empezar a ejercitarse.
