@@ -12,3 +12,15 @@ Un Instructor puede ver la tabla de medición de un alumno y agregar una nueva m
 
 * Un usuario Alumno puede ver su informacion personal, medidas y rutinas asignadas.
 
+## Diagrama de la arquitectura en el caso de un instructor que agrega medidas a un alumno
+
+1. El instructor se loguea en el sistema e ingresa a la tabla de medidas del alumno deseado.
+Completa el formulario con las medidas y guarda los cambios
+2. El componente nuevaMedicion de angular crea el objeto medición y se lo pasa al provider userProvider. Este realiza una request http del tipo PUT al servidor.
+3. El controller UserController del servidor recibe la request con el objeto medición.
+4. El servicio UserService realiza la búsqueda del usuario al cual se le agrega la nueva medición y si lo encuentra realiza el update.
+5. El DAO UserDAO realiza el método update() en la base de datos.
+6. El instructor es redirigido a la vista de la tabla de mediciones del alumno ya actualizada.
+
+
+![arquitecturaCaso](https://github.com/MatiCava/GestionFitTip/blob/master/doc/Arquitectura.png)
