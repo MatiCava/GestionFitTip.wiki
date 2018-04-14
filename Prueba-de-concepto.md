@@ -12,6 +12,3 @@ Un Instructor puede ver la tabla de medición de un alumno y agregar una nueva m
 
 * Un usuario Alumno puede ver su informacion personal, medidas y rutinas asignadas.
 
-## Diagrama del caso en el cual se incorporan medidas a un nuevo Alumno
-
-![arquitecturaCaso](https://github.com/MatiCava/GestionFitTip/blob/master/doc/Arquitectura.png)
