@@ -1,3 +1,5 @@
+[Presentacion ppt](https://docs.google.com/presentation/d/1225nIZyBY_szsmK_DnueTSaaaDF6vpFYrXwPrkSZhsE/)
+
 Para esta prueba de concepto se agregaron las siguientes funcionalidades:
 * Logeo simplificado de usuarios:
 Se implementó una versión simple de logeo para manejar los roles de los usuarios. Ésto es solo una comprobación de usuario-contraseña para obtener el rol del usuario logeado.
