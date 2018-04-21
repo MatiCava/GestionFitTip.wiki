@@ -14,7 +14,7 @@ Un instructor se logea en la aplicación, quiere asignarle una rutina a un alumn
 Un alumno se logea en la aplicación y quiere ver las novedades sobre el gimnasio en instagram así que clickea en la pestaña de instagram y se le cargan las ultimas publicaciones.
 
 ### Registrarse en el sistema como alumno
-
+Un alumno nuevo desea registrarse en la aplicación por lo que clickea el botón de registrarse. Este lo dirige hacia la pestaña donde le pide una foto de el y luego los datos personales (usuario, contraseña, mail, nombre y apellido, fecha de nacimiento, teléfono, peso, observaciones, objetivo y patologías).
 
 ## Diagrama caso de uso
 ![Diagrama casos de uso](https://github.com/MatiCava/GestionFitTip/blob/master/doc/Caso_de_uso.png)
