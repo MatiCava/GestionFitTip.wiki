@@ -1,2 +1,9 @@
 # Entrega 2
 ## Nuevos casos de uso
+
+##Confirmacion por mail
+Un nuevo alumno se registra en la aplicación por primera vez llenando sus datos como describimos en la entrega 1 y le llega un mail a la cuenta de gmail que este ingresa con un mensaje de bievenida.
+Un instructor ya logeado en la aplicación decide asignarle una nueva rutina a un alumno, a este le llegará un mail a su cuenta de gmail con un mensaje de que tiene una nueva rutina asignada.
+
+##Grafico de mediciones
+Un alumno desea ver su crecimiento luego de unas cuantas mediciones a lo largo de X tiempo, por lo que se logea en la aplicación, va a la pestaña de mediciones y puede observar con una gráfica claramente su trayectoria en el gimnasio.
