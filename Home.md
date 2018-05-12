@@ -16,6 +16,7 @@ Nuestro objetivo es proporcionar herramientas para el fácil manejo de tareas b�
 - Java 8
 - Spring Boot
 - Ionic 3
+- Angular 5
 
 ## Alcance
 Las funcionalidades mínimas a implementar para el “core” de la aplicación son:
