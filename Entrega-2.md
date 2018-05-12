@@ -13,3 +13,5 @@ Un alumno desea ver su crecimiento luego de unas cuantas mediciones a lo largo d
 
 ## Seguridad vía token
 Si un usuario trata de ingresar a una pagina sin loguearse no se le permite. Cuando se loguea se genera un token que se le asigna, este es necesario para la autenticación. También se contempla el rol del usuario para permitirle, o no, acceder a ciertos recursos de la API.
+
+![CasosDeUsoEntrega2](https://github.com/MatiCava/GestionFitTip/blob/master/doc/Caso_de_uso%20_Entrega2.png)
