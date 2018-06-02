@@ -13,4 +13,8 @@ Un nuevo alumno desea ingresar al establecimiento, primero mediante la app hace 
 ## Envio de promociones a alumnos/ex-alumnos
 Un instructor desea enviar una promo a todos los alumnos y ex-alumnos por lo que se dirige a la ventana con de promos y escribe asunto, texto y si quiere puede subir una imagen, hace click en enviar y le llegara a todos por gmail.
 
+## Casos de uso modificados
+
+## Ver alumnos,rutinas y ejercicios para instructores
+Los instructores pueden buscar entre alumnos,rutinas y ejercicios mediante una barra de búsqueda.
 ![CasosDeUsoEntrega3](https://github.com/MatiCava/GestionFitTip/blob/master/doc/Caso_de_uso_Entrega3.png)
