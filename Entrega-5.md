@@ -16,3 +16,7 @@ Un alumno puede ver un gráfico con su porcentaje de asistencia en su dashboard.
 
 * Agregar clases a alumno
 Ahora al agregar clases en alumno se muestran solo los días y horarios disponibles ( Con un instructor asignado)
+
+* Diagrama de casos de uso
+
+![Diagrama_Entrega5](https://github.com/MatiCava/GestionFitTip/blob/master/doc/Caso_de_uso_Entrega5.png)
